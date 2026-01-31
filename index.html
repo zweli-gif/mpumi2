@@ -2,68 +2,194 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Growth Farm | Command Center</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Growth Farm · The Farmstead</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
-        .glass-effect {
-            background: rgba(255, 255, 255, 0.8);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+        :root {
+            --soil: #4A3425;
+            --soil-light: #5D4037;
+            --balloon: #D4858D;
+            --balloon-light: #E5A5AD;
+            --canvas: #F5F1EB;
+            --canvas-dark: #E8E4DE;
+            --white: #FFFFFF;
+            --success: #4A7C59;
+            --warning: #C9A227;
+            --error: #8B4049;
+            --info: #5C7A99;
+            --text-primary: #3D2817;
+            --text-secondary: #6B5444;
+            --text-muted: #8D7B6B;
         }
-    </style>
-</head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased">
 
-    <aside class="hidden md:flex fixed left-0 top-0 h-full w-64 bg-indigo-900 text-white flex-col p-6 shadow-2xl">
-        <h1 class="text-2xl font-black tracking-tighter mb-10">GROWTH FARM</h1>
-        <nav class="space-y-2">
-            <a href="#" class="block p-3 bg-indigo-800 rounded-xl font-medium text-white">Main Hub</a>
-            <a href="./executive_dashboard_summary_1/index.html" class="block p-3 hover:bg-indigo-700 rounded-xl transition">Executive View</a>
-            <a href="./operations_menu_&_bd_pipeline_1/index.html" class="block p-3 hover:bg-indigo-700 rounded-xl transition">Operations</a>
-            <a href="./pipelines_-_admin_compliance_1/index.html" class="block p-3 hover:bg-indigo-700 rounded-xl transition">Compliance</a>
-        </nav>
-    </aside>
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        html, body { height: 100%; overflow: hidden; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--canvas);
+            color: var(--text-primary);
+            font-size: 14px;
+            line-height: 1.5;
+        }
 
-    <main class="md:ml-64 p-6 lg:p-12">
-        <header class="flex justify-between items-center mb-10">
-            <div>
-                <h2 class="text-3xl font-bold text-slate-800">Project Overview</h2>
-                <p class="text-slate-500">Welcome to the Growth Farm strategic ecosystem.</p>
-            </div>
-            <div class="h-12 w-12 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold shadow-lg">GF</div>
-        </header>
+        .app {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            max-width: 480px;
+            margin: 0 auto;
+            background: var(--canvas);
+            position: relative;
+            overflow: hidden;
+        }
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            
-            <a href="./executive_dashboard_summary_1/index.html" class="glass-effect p-6 rounded-3xl shadow-sm hover:shadow-xl transition-all group">
-                <div class="h-12 w-12 bg-blue-100 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition">📈</div>
-                <h3 class="font-bold text-lg">Executive Dashboard</h3>
-                <p class="text-sm text-slate-500">Strategic summaries and high-level growth metrics.</p>
-            </a>
+        /* HEADER */
+        .header {
+            background: var(--soil);
+            color: var(--canvas);
+            padding: 16px 20px;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
 
-            <a href="./operations_menu_&_bd_pipeline_1/index.html" class="glass-effect p-6 rounded-3xl shadow-sm hover:shadow-xl transition-all group">
-                <div class="h-12 w-12 bg-green-100 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition">⚙️</div>
-                <h3 class="font-bold text-lg">Operations & Pipeline</h3>
-                <p class="text-sm text-slate-500">Venture tracking and business development flow.</p>
-            </a>
+        .header-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 4px;
+        }
 
-            <a href="./accountability_completion_notification/index.html" class="glass-effect p-6 rounded-3xl shadow-sm hover:shadow-xl transition-all group">
-                <div class="h-12 w-12 bg-purple-100 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition">🤝</div>
-                <h3 class="font-bold text-lg">Accountability Partner</h3>
-                <p class="text-sm text-slate-500">Internal nudges and completion notifications.</p>
-            </a>
+        .logo {
+            display: flex;
+            flex-direction: column;
+            line-height: 0.9;
+        }
 
-        </div>
+        .logo-growth, .logo-farm {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+        }
 
-        <section class="mt-12 bg-white p-8 rounded-3xl border border-slate-100 shadow-sm">
-            <h3 class="font-bold mb-4">Monthly Strategic Progress</h3>
-            <div class="w-full bg-slate-100 h-4 rounded-full overflow-hidden">
-                <div class="bg-indigo-600 h-full w-[75%]"></div>
-            </div>
-            <p class="text-xs text-slate-400 mt-2 text-right italic">Current Target: 75% Completion</p>
-        </section>
-    </main>
+        .logo-farm { position: relative; }
 
-</body>
-</html>
+        .balloon-icon {
+            position: absolute;
+            left: 3px;
+            top: -8px;
+            width: 8px;
+            height: 10px;
+            background: var(--balloon);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            transform: rotate(-8deg);
+        }
+
+        .balloon-icon::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 1px;
+            height: 8px;
+            background: var(--canvas);
+        }
+
+        .date-badge {
+            background: rgba(255,255,255,0.15);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .header-subtitle {
+            font-size: 11px;
+            opacity: 0.7;
+            margin-top: 2px;
+        }
+
+        /* MAIN CONTENT AREA */
+        .main {
+            flex: 1;
+            overflow-y: auto;
+            overflow-x: hidden;
+            -webkit-overflow-scrolling: touch;
+            padding-bottom: 80px;
+        }
+
+        .page {
+            display: none;
+            padding: 16px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .page.active { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* FARMSTEAD HOME STYLES */
+        .mission-container {
+            text-align: center;
+            padding: 24px 10px 32px;
+        }
+        
+        .mission-label {
+            font-size: 10px; 
+            color: var(--text-muted); 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        .mission-text {
+            font-family: 'Playfair Display', serif; 
+            font-size: 26px; 
+            line-height: 1.3; 
+            color: var(--soil); 
+            margin-bottom: 24px;
+        }
+
+        .mission-divider {
+            width: 40px; 
+            height: 3px; 
+            background: var(--balloon); 
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        .home-section-title {
+            font-size: 11px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            padding: 0 4px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .check-in-btn {
+            color: var(--balloon);
+            background: none;
+            border: none;
+            font-weight: 600;
+            font-size: 11px;
+            cursor: pointer;
+        }
+
+        .pulse-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(74, 52, 37, 0.04);
+            margin-bottom:
