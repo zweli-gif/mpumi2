@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add Weekly Activity - Growth Farm</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5d4037",
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#1c1816",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom hide scrollbar for horizontal chip row */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<!-- Modal Container Backdrop -->
+<div class="fixed inset-0 bg-[#141414]/60 flex flex-col justify-end z-50">
+<!-- Bottom Sheet Content -->
+<div class="bg-white dark:bg-[#25211f] rounded-t-xl flex flex-col max-h-[92vh] w-full overflow-hidden shadow-2xl">
+<!-- Bottom Sheet Handle -->
+<div class="flex h-6 w-full items-center justify-center shrink-0">
+<div class="h-1.5 w-10 rounded-full bg-[#dfd9d8] dark:bg-[#4d4442]"></div>
+</div>
+<!-- Top App Bar -->
+<div class="flex items-center p-4 border-b border-[#dfd9d8] dark:border-[#4d4442] justify-between">
+<button class="text-primary dark:text-[#a38c84] text-base font-medium leading-normal w-16">Cancel</button>
+<h2 class="text-[#161312] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Add Weekly Activity</h2>
+<div class="flex w-16 items-center justify-end">
+<button class="text-white bg-primary px-4 py-1.5 rounded-full text-sm font-bold leading-normal tracking-[0.015em] shrink-0">Save</button>
+</div>
+</div>
+<!-- Scrollable Form Area -->
+<div class="overflow-y-auto pb-10">
+<!-- Activity Description (TextField textarea style) -->
+<div class="flex flex-col gap-1 px-4 py-4">
+<label class="flex flex-col w-full">
+<p class="text-[#161312] dark:text-[#e5e1e0] text-sm font-bold leading-normal pb-2 uppercase tracking-wider">Activity Description*</p>
+<textarea class="form-input flex w-full rounded-lg text-[#161312] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] focus:border-primary min-h-24 placeholder:text-[#7e6d67] p-3 text-base font-normal leading-normal" placeholder="What needs to be done?"></textarea>
+</label>
+</div>
+<!-- Focus Area (Dropdown style) -->
+<div class="flex flex-col gap-1 px-4 py-2" style="--select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(93,64,55)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e');">
+<label class="flex flex-col w-full">
+<p class="text-[#161312] dark:text-[#e5e1e0] text-sm font-bold leading-normal pb-2 uppercase tracking-wider">Focus Area*</p>
+<select class="form-select flex w-full rounded-lg text-[#161312] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] focus:border-primary h-12 bg-[image:--select-button-svg] p-3 text-base font-normal leading-normal appearance-none">
+<option value="">Select focus area</option>
+<option value="revops">Revenue Operations</option>
+<option value="growth">Market Expansion</option>
+<option value="finance">Financial Oversight</option>
+<option value="talent">Talent Acquisition</option>
+</select>
+</label>
+</div>
+<!-- Monthly Goal (Dropdown style) -->
+<div class="flex flex-col gap-1 px-4 py-2" style="--select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(126,109,103)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e');">
+<label class="flex flex-col w-full">
+<p class="text-[#161312] dark:text-[#e5e1e0] text-sm font-bold leading-normal pb-2 uppercase tracking-wider">Monthly Goal Alignment</p>
+<select class="form-select flex w-full rounded-lg text-[#161312] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] focus:border-primary h-12 bg-[image:--select-button-svg] p-3 text-base font-normal leading-normal appearance-none">
+<option value="">Link to a monthly goal</option>
+<option value="q3_rev">Increase Q3 Recurring Revenue by 20%</option>
+<option value="burn">Reduce Monthly Burn Rate to $150k</option>
+<option value="nps">Improve Customer NPS to 75+</option>
+</select>
+</label>
+</div>
+<!-- Due Day Chips -->
+<div class="px-4 py-4">
+<p class="text-[#161312] dark:text-[#e5e1e0] text-sm font-bold leading-normal pb-3 uppercase tracking-wider">Due Day</p>
+<div class="flex gap-2 overflow-x-auto no-scrollbar">
+<button class="flex-1 min-w-[40px] h-12 flex items-center justify-center rounded-lg border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] text-[#161312] dark:text-white font-medium hover:bg-primary/5 active:bg-primary/10">M</button>
+<button class="flex-1 min-w-[40px] h-12 flex items-center justify-center rounded-lg border border-primary bg-primary text-white font-bold">T</button>
+<button class="flex-1 min-w-[40px] h-12 flex items-center justify-center rounded-lg border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] text-[#161312] dark:text-white font-medium hover:bg-primary/5">W</button>
+<button class="flex-1 min-w-[40px] h-12 flex items-center justify-center rounded-lg border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] text-[#161312] dark:text-white font-medium hover:bg-primary/5">T</button>
+<button class="flex-1 min-w-[40px] h-12 flex items-center justify-center rounded-lg border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] text-[#161312] dark:text-white font-medium hover:bg-primary/5">F</button>
+<button class="flex-1 min-w-[40px] h-12 flex items-center justify-center rounded-lg border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] text-[#161312] dark:text-white font-medium hover:bg-primary/5">S</button>
+<button class="flex-1 min-w-[40px] h-12 flex items-center justify-center rounded-lg border border-[#dfd9d8] dark:border-[#4d4442] bg-white dark:bg-[#2c2724] text-[#161312] dark:text-white font-medium hover:bg-primary/5">S</button>
+</div>
+</div>
+<!-- Row: Owner and Status -->
+<div class="flex gap-4 px-4 py-2">
+<!-- Owner Picker -->
+<div class="flex-1">
+<p class="text-[#161312] dark:text-[#e5e1e0] text-sm font-bold leading-normal pb-2 uppercase tracking-wider">Owner</p>
+<div class="flex items-center gap-3 border border-[#dfd9d8] dark:border-[#4d4442] rounded-lg p-2.5 bg-white dark:bg-[#2c2724]">
+<div class="size-7 rounded-full bg-primary/20 flex items-center justify-center text-primary dark:text-[#a38c84] overflow-hidden">
+<img alt="User avatar" class="size-full object-cover" data-alt="Corporate headshot profile photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVLwSPD5Kbvn-dYcfdVnlZ_reIbPkp2xm2boO4RxTWXMkzgw1uNwsbmvtoMLBYsqXHRY2vDHyMZN7BW1tzH49Wzu5TNZG96lftWSYr44uh1tfxQnYhA4XLteig_VIhfwINzQyiTKQSW2n2d4Q9wNrsHIdcxpx3cLoXISpQhgRFRFhCumBTMwDPHDt8Cnr7lvSfZzsW5UmqMMyvvIXncbaOgUIwydLPHIcUKHaE8H5oMaB3xBLt4GoNy-CHHEDOJMQ-xZmczZ9VjSY"/>
+</div>
+<span class="text-[#161312] dark:text-white text-sm font-medium">Alex Chen</span>
+<span class="material-symbols-outlined ml-auto text-primary text-xl">expand_more</span>
+</div>
+</div>
+<!-- Status Picker -->
+<div class="flex-1">
+<p class="text-[#161312] dark:text-[#e5e1e0] text-sm font-bold leading-normal pb-2 uppercase tracking-wider">Status</p>
+<div class="flex items-center gap-2 border border-[#dfd9d8] dark:border-[#4d4442] rounded-lg p-2.5 bg-white dark:bg-[#2c2724]">
+<div class="size-2.5 rounded-full bg-blue-500"></div>
+<span class="text-[#161312] dark:text-white text-sm font-medium">Planned</span>
+<span class="material-symbols-outlined ml-auto text-primary text-xl">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Footer Spacer for scrolling -->
+<div class="h-10"></div>
+</div>
+</div>
+</div>
+</body></html>

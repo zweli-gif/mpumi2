@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Growth Farm - Operations</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4a3728",
+                        accent: "#d68c93",
+                        "background-light": "#f5f2ed",
+                        "background-dark": "#121212",
+                        "card-light": "#ffffff",
+                        "card-dark": "#1e1e1e",
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "12px",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-primary dark:text-gray-100 font-sans min-h-screen">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 ios-blur border-b border-primary/10 dark:border-white/10 px-4 pt-12 pb-4">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-accent flex items-center justify-center text-white shadow-sm overflow-hidden">
+<span class="material-icons-round text-lg">eco</span>
+</div>
+<h1 class="font-display text-2xl tracking-tight">Growth Farm</h1>
+</div>
+<button class="p-2 rounded-full hover:bg-primary/5 dark:hover:bg-white/5 transition-colors">
+<span class="material-icons-round">notifications_none</span>
+</button>
+</div>
+<div class="space-y-1">
+<h2 class="text-xs font-semibold uppercase tracking-widest text-primary/60 dark:text-white/50">Operations</h2>
+<h3 class="font-display text-3xl">Project Delivery</h3>
+</div>
+</header>
+<div class="px-4 py-4">
+<div class="bg-primary/5 dark:bg-white/5 p-1 rounded-xl flex">
+<button class="flex-1 py-2 text-sm font-medium rounded-lg bg-white dark:bg-primary shadow-sm dark:shadow-none text-primary dark:text-white transition-all">
+                Project Delivery
+            </button>
+<button class="flex-1 py-2 text-sm font-medium text-primary/60 dark:text-white/50 hover:text-primary dark:hover:text-white transition-all">
+                Financials
+            </button>
+<button class="flex-1 py-2 text-sm font-medium text-primary/60 dark:text-white/50 hover:text-primary dark:hover:text-white transition-all">
+                Compliance
+            </button>
+</div>
+</div>
+<div class="px-4 grid grid-cols-2 gap-4 mb-6">
+<div class="bg-card-light dark:bg-card-dark p-4 rounded-2xl shadow-sm border border-primary/5 dark:border-white/5">
+<p class="text-xs font-medium text-primary/60 dark:text-white/40 mb-1">Total Projected</p>
+<p class="font-display text-xl">R 450k</p>
+</div>
+<div class="bg-card-light dark:bg-card-dark p-4 rounded-2xl shadow-sm border border-primary/5 dark:border-white/5">
+<p class="text-xs font-medium text-primary/60 dark:text-white/40 mb-1">Actual (MTD)</p>
+<p class="font-display text-xl text-accent">R 382k</p>
+</div>
+</div>
+<main class="px-4 pb-24">
+<div class="bg-card-light dark:bg-card-dark rounded-2xl shadow-sm border border-primary/5 dark:border-white/5 overflow-hidden">
+<div class="overflow-x-auto no-scrollbar">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-primary/5 dark:border-white/5">
+<th class="py-4 px-4 text-[10px] font-bold uppercase tracking-wider text-primary/40 dark:text-white/30">Client &amp; Project</th>
+<th class="py-4 px-4 text-[10px] font-bold uppercase tracking-wider text-primary/40 dark:text-white/30 text-center">Res.</th>
+<th class="py-4 px-4 text-[10px] font-bold uppercase tracking-wider text-primary/40 dark:text-white/30 text-right">Projected</th>
+<th class="py-4 px-4 text-[10px] font-bold uppercase tracking-wider text-primary/40 dark:text-white/30 text-right">Actual/Mo</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-primary/5 dark:divide-white/5">
+<tr class="active:bg-primary/5 dark:active:bg-white/5 transition-colors">
+<td class="py-4 px-4">
+<p class="font-semibold text-sm">TechVanguard</p>
+<p class="text-[11px] text-primary/60 dark:text-white/40">Cloud Migration</p>
+</td>
+<td class="py-4 px-4 text-center">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-accent/10 dark:bg-accent/20 text-[10px] font-bold text-accent">4</span>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-medium">R 120k</p>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-semibold text-accent">R 115k</p>
+</td>
+</tr>
+<tr class="active:bg-primary/5 dark:active:bg-white/5 transition-colors">
+<td class="py-4 px-4">
+<p class="font-semibold text-sm">Solaris Retail</p>
+<p class="text-[11px] text-primary/60 dark:text-white/40">E-comm SEO</p>
+</td>
+<td class="py-4 px-4 text-center">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-accent/10 dark:bg-accent/20 text-[10px] font-bold text-accent">2</span>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-medium">R 45k</p>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-semibold text-accent">R 45k</p>
+</td>
+</tr>
+<tr class="active:bg-primary/5 dark:active:bg-white/5 transition-colors">
+<td class="py-4 px-4">
+<p class="font-semibold text-sm">Global Logistics</p>
+<p class="text-[11px] text-primary/60 dark:text-white/40">Odoo Customization</p>
+</td>
+<td class="py-4 px-4 text-center">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-accent/10 dark:bg-accent/20 text-[10px] font-bold text-accent">6</span>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-medium">R 185k</p>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-semibold text-accent">R 140k</p>
+</td>
+</tr>
+<tr class="active:bg-primary/5 dark:active:bg-white/5 transition-colors">
+<td class="py-4 px-4">
+<p class="font-semibold text-sm">Astra Fintech</p>
+<p class="text-[11px] text-primary/60 dark:text-white/40">Security Audit</p>
+</td>
+<td class="py-4 px-4 text-center">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-accent/10 dark:bg-accent/20 text-[10px] font-bold text-accent">3</span>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-medium">R 95k</p>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-semibold text-accent">R 82k</p>
+</td>
+</tr>
+<tr class="active:bg-primary/5 dark:active:bg-white/5 transition-colors">
+<td class="py-4 px-4">
+<p class="font-semibold text-sm">GrowthFarm Beta</p>
+<p class="text-[11px] text-primary/60 dark:text-white/40">Internal Ops App</p>
+</td>
+<td class="py-4 px-4 text-center">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-accent/10 dark:bg-accent/20 text-[10px] font-bold text-accent">1</span>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-medium">—</p>
+</td>
+<td class="py-4 px-4 text-right">
+<p class="text-sm font-semibold text-accent">—</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-4 bg-primary/[0.02] dark:bg-white/[0.02] border-t border-primary/5 dark:border-white/5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<img alt="Google Drive" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWZJX6e_8lIB211gXS-9125Tn0V7g9VwhzZTyj1QQLgPr7W4ERusYvFUVl6a7WxcxqF-FqL6VOqGavjq26vzkJ0ZxhWzZkJsgra2XzxzMAlHLbUNZbvLKaZBKtr0OcNippYS1zxE3OYN56CvENAjbxv0z0wibAH6-L2tWC9nZ0eN7o1RuZkUjfKVijP3jAXtIxXK_qV2U5s3aXZ-zcWxBEv6hHmJpC6whMlzqy405ijmeDFADLxkiTQGFnzu2ft9p4leYux6wvkis"/>
+<span class="text-[10px] font-medium text-primary/40 dark:text-white/30 uppercase tracking-widest">Linked Google Drive Docs</span>
+</div>
+<span class="text-[10px] font-bold text-primary/60 dark:text-white/40">12 Files</span>
+</div>
+</div>
+<div class="mt-4 flex justify-between items-center px-2">
+<span class="text-xs text-primary/40 dark:text-white/30 italic">Last updated: 14 Feb 2026</span>
+<button class="text-xs font-semibold text-accent flex items-center gap-1">
+                View Full Report
+                <span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</main>
+<button class="fixed right-6 bottom-24 w-14 h-14 bg-primary text-white rounded-full shadow-xl flex items-center justify-center active:scale-90 transition-transform z-40">
+<span class="material-icons-round text-3xl">add</span>
+</button>
+<nav class="fixed bottom-0 left-0 right-0 bg-background-light/95 dark:bg-background-dark/95 border-t border-primary/10 dark:border-white/10 px-6 py-3 pb-8 flex justify-between items-center ios-blur z-50">
+<button class="flex flex-col items-center gap-1 text-accent">
+<span class="material-icons-round">dashboard</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary/40 dark:text-white/40">
+<span class="material-icons-round">business_center</span>
+<span class="text-[10px] font-medium">Projects</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary/40 dark:text-white/40">
+<span class="material-icons-round">analytics</span>
+<span class="text-[10px] font-medium">Reports</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary/40 dark:text-white/40">
+<span class="material-icons-round">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</button>
+</nav>
+<script>
+        // Simple dark mode toggle helper if needed manually
+        // For this demo, it follows the system/class pref
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>

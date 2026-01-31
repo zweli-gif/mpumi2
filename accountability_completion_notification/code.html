@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Accountability Completion Notification</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Spline Sans -->
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d4a5a5",
+              "background-light": "#f7f6f6",
+              "background-dark": "#1d1515",
+              "growth-brown": "#5D4037",
+            },
+            fontFamily: {
+              "display": ["Spline Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: "Spline Sans", sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-growth-brown dark:text-white antialiased">
+<!-- Mobile Screen Wrapper -->
+<div class="relative mx-auto min-h-screen max-w-[430px] overflow-hidden bg-background-light dark:bg-background-dark shadow-2xl">
+<!-- DASHBOARD BACKGROUND (Static content behind the overlay) -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Growth Farm</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 w-12 items-center justify-center rounded-xl bg-transparent transition-colors hover:bg-primary/10">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="px-4 py-2">
+<!-- SectionHeader Component -->
+<div class="flex items-center justify-between pt-5 pb-3">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em]">Weekly Activity</h2>
+<span class="text-sm font-medium text-primary">View All</span>
+</div>
+<!-- ListItems representing Dashboard content -->
+<div class="space-y-1">
+<!-- ListItem 1 -->
+<div class="flex items-center gap-4 rounded-xl bg-white/50 dark:bg-white/5 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex size-7 items-center justify-center">
+<input class="h-5 w-5 rounded border-primary border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none" type="checkbox"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal line-clamp-1">Morning Meditation</p>
+<p class="text-primary text-sm font-normal leading-normal">In progress</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-sm opacity-60">Today</p></div>
+</div>
+<!-- ListItem 2 -->
+<div class="flex items-center gap-4 rounded-xl bg-white/50 dark:bg-white/5 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex size-7 items-center justify-center">
+<input checked="" class="h-5 w-5 rounded border-primary border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none" type="checkbox"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal line-clamp-1">Daily Journaling</p>
+<p class="text-primary text-sm font-normal leading-normal">Completed</p>
+</div>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+</div>
+<!-- ListItem 3 (Blurred/obscured for effect) -->
+<div class="flex items-center gap-4 rounded-xl bg-white/50 dark:bg-white/5 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex size-7 items-center justify-center">
+<input class="h-5 w-5 rounded border-primary border-2 bg-transparent text-primary" type="checkbox"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal line-clamp-1">Hydration Goal</p>
+<p class="text-primary text-sm font-normal leading-normal">2 of 3L</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-sm opacity-60">Today</p></div>
+</div>
+</div>
+</main>
+<!-- OVERLAY NOTIFICATION -->
+<div class="absolute inset-0 z-50 flex flex-col items-center justify-center bg-background-dark/60 backdrop-blur-[2px] p-6">
+<!-- Toast Notification Card -->
+<div class="relative w-full overflow-hidden rounded-xl bg-white dark:bg-[#251b1b] p-6 shadow-2xl border border-primary/20">
+<!-- Top Decoration (Subtle Pink Gradient) -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-growth-brown/50"></div>
+<div class="flex flex-col items-center text-center">
+<!-- Partner Profile Picture -->
+<div class="relative mb-4">
+<div class="h-20 w-20 overflow-hidden rounded-full border-4 border-primary ring-4 ring-primary/10">
+<img alt="Profile" class="h-full w-full object-cover" data-alt="Friendly female partner smiling in profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTrWqCuP2ekv5iiDGslkO4fUozlTENqhduSiLQQ6ihqIebx16BzfiMNabhv1oWLjd46R2GkuoZbRSZorPUEFbVz92yuvCDvoa4i4Zs0tlqfPBt2a1fZbUJNIZDD8xFmGfJhtXIJXGwyjApCNVhYdrKtCqa4sX1P8cC6KYUo-mTgi2Zl15ie46AaEixG-tnf5hv3ZTXVCbgVcRM0ahrUII30Ye65ulbC4-UXm-KPOLRxQLcdCQs_Ieov_IkW2HCV32yvCEAqe9hzpI"/>
+</div>
+<div class="absolute -bottom-1 -right-1 flex h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-background-dark shadow-md">
+<span class="text-xl">🎉</span>
+</div>
+</div>
+<!-- Celebration Content -->
+<div class="mb-6">
+<h3 class="text-xl font-bold text-growth-brown dark:text-white">Celebration!</h3>
+<p class="mt-2 text-base leading-relaxed text-growth-brown/80 dark:text-white/80">
+<span class="font-bold text-growth-brown dark:text-primary">Sarah Chen</span> has just completed her weekly activity:
+                            <span class="block mt-1 font-semibold italic text-primary">"Sunrise Yoga Flow"</span>
+</p>
+</div>
+<!-- Action Buttons -->
+<div class="flex w-full flex-col gap-3">
+<!-- Primary Action: High Five -->
+<button class="flex h-14 w-full items-center justify-center gap-3 rounded-lg bg-primary font-bold text-white shadow-lg shadow-primary/30 transition-transform active:scale-95">
+<span class="material-symbols-outlined">front_hand</span>
+                            Send High-Five
+                        </button>
+<!-- Secondary Action: Details -->
+<button class="flex h-12 w-full items-center justify-center rounded-lg border border-primary/30 bg-transparent font-medium text-growth-brown dark:text-primary transition-colors hover:bg-primary/5 active:bg-primary/10">
+                            View Details
+                        </button>
+</div>
+</div>
+<!-- Dismiss Icon -->
+<button class="absolute top-4 right-4 flex size-8 items-center justify-center rounded-full text-growth-brown/50 dark:text-white/40">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Tap outside indicator -->
+<p class="mt-6 text-sm font-medium text-white/50">Tap anywhere to dismiss</p>
+</div>
+<!-- BOTTOM SHEET HANDLE (Mimicking the OS-level indicator) -->
+<div class="absolute bottom-0 left-0 flex w-full flex-col items-center bg-transparent pb-2">
+<div class="h-1.5 w-32 rounded-full bg-white/20"></div>
+</div>
+</div>
+</body></html>

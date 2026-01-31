@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Accountability Partner Nudge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<!-- Screen Container (iOS Mockup) -->
+<div class="relative mx-auto min-h-screen max-w-[430px] overflow-hidden bg-zinc-900 shadow-2xl">
+<!-- Mock Background (Weekly Planner Context) -->
+<div class="absolute inset-0 opacity-20 pointer-events-none p-6">
+<div class="h-8 w-1/2 bg-white/20 rounded mb-8"></div>
+<div class="space-y-4">
+<div class="h-24 w-full bg-white/10 rounded-xl"></div>
+<div class="h-24 w-full bg-white/10 rounded-xl"></div>
+<div class="h-24 w-full bg-white/10 rounded-xl"></div>
+</div>
+</div>
+<!-- Overlay / Backdrop -->
+<div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+<!-- Bottom Sheet Modal -->
+<div class="absolute bottom-0 left-0 right-0 flex flex-col bg-background-light dark:bg-background-dark rounded-t-xl overflow-hidden border-t border-white/10">
+<!-- BottomSheetHandle -->
+<div class="flex h-auto w-full flex-col items-center">
+<button class="flex h-6 w-full items-center justify-center">
+<div class="h-1.5 w-10 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+</button>
+</div>
+<!-- TopAppBar -->
+<div class="flex items-center p-4 pt-1 justify-between">
+<div class="text-zinc-900 dark:text-white flex size-10 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined cursor-pointer">close</span>
+</div>
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center">Nudge Partner</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</div>
+<div class="px-4 py-2">
+<!-- ProfileHeader -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-3 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-24 w-24 border-2 border-primary/30" data-alt="Profile photo of accountability partner Alex" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBrEFM1z_zkXh5vU3gammkBS1w2GzPXAtRGtLW9HB1aAuqWgWPRcoTFrvo5clnAVnO-zBRRCuTTQNQDJBrgT0H4OwGIUaCu-Zz8rFg3yz9Jf-9zbZbtUbGwGD07bOtnYufqpi2htrJXDbmeNy5SvAz2fEh7fBRojJV_Jm_01tkcPcL66TqXES5x2TrtShY29T0AQMIqO69L6oYltL9VltZFqBSXJ57gaVuH-z3PPks9eb9rOh60b91z5xDmA80_SfDo6ASXfbnt2Wo");'>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-zinc-900 dark:text-white text-xl font-bold leading-tight tracking-tight text-center">Alex Rivers</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal text-center">Accountability Partner</p>
+</div>
+</div>
+</div>
+</div>
+<!-- BodyText -->
+<div class="px-2">
+<p class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-relaxed text-center">
+                        Send a quick check-in message to stay on track with your <span class="text-primary font-semibold">"Morning Deep Work"</span> goal.
+                    </p>
+</div>
+<!-- TextField (Message Area) -->
+<div class="flex flex-col gap-2 py-4">
+<div class="flex flex-col w-full">
+<label class="pb-2">
+<span class="text-zinc-900 dark:text-white text-sm font-semibold">Message Script</span>
+</label>
+<div class="relative">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 min-h-32 placeholder:text-zinc-400 p-4 text-base font-normal leading-relaxed">Hey Alex, I'm working on Morning Deep Work and need a quick check-in. Can we sync?</textarea>
+<div class="absolute bottom-3 right-3">
+<span class="material-symbols-outlined text-zinc-400 text-lg">edit</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="py-4 pb-8 space-y-3">
+<button class="w-full h-14 bg-primary hover:bg-primary/90 text-white rounded-xl font-bold text-lg flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined">send</span>
+                        Send Nudge
+                    </button>
+<button class="w-full h-12 bg-transparent text-zinc-500 dark:text-zinc-400 font-medium text-base hover:text-zinc-900 dark:hover:text-white transition-colors">
+                        Cancel
+                    </button>
+</div>
+</div>
+<!-- iOS Home Indicator Mockup -->
+<div class="flex justify-center pb-2">
+<div class="h-1.5 w-32 rounded-full bg-zinc-300 dark:bg-zinc-800"></div>
+</div>
+</div>
+</div>
+</body></html>

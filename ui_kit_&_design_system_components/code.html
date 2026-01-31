@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Growth Farm Design System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d4a5a5",
+                        "secondary-brown": "#5D4037",
+                        "background-light": "#f7f6f6",
+                        "background-dark": "#1d1515",
+                        "card-dark": "#2c2121",
+                        "border-dark": "#574242"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .serif-label {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-border-dark/20">
+<div class="flex items-center p-4 justify-between max-w-[480px] mx-auto">
+<div class="flex size-12 items-center justify-start">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center font-display">Design System</h2>
+<div class="flex w-12 items-center justify-end">
+<p class="text-primary text-xs font-bold uppercase tracking-wider">v1.0</p>
+</div>
+</div>
+</div>
+<main class="max-w-[480px] mx-auto pb-24">
+<!-- Typography Section -->
+<section class="px-4 pt-6">
+<h3 class="serif-label text-xl font-bold mb-4 border-b border-border-dark pb-2">Typography</h3>
+<div class="space-y-4 bg-card-dark p-4 rounded-xl border border-border-dark">
+<div>
+<p class="text-xs text-primary mb-1 uppercase tracking-widest font-bold">Display Serif (Labels)</p>
+<p class="serif-label text-2xl">Playfair Display Semibold</p>
+</div>
+<div>
+<p class="text-xs text-primary mb-1 uppercase tracking-widest font-bold">Body &amp; UI (Inter)</p>
+<p class="font-display text-base">Inter Regular - The quick brown fox jumps over the lazy dog.</p>
+</div>
+</div>
+</section>
+<!-- Buttons Section -->
+<section class="px-4 pt-8">
+<h3 class="serif-label text-xl font-bold mb-4 border-b border-border-dark pb-2">Action Elements</h3>
+<div class="flex flex-col gap-3">
+<div class="bg-card-dark p-4 rounded-xl border border-border-dark space-y-4">
+<div class="space-y-2">
+<p class="text-[10px] text-slate-400 uppercase font-bold">Primary Action</p>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-lg h-12 px-5 bg-primary text-background-dark text-base font-bold transition-all active:scale-95">
+<span class="truncate">Primary Pink (#D4A5A5)</span>
+</button>
+</div>
+<div class="space-y-2">
+<p class="text-[10px] text-slate-400 uppercase font-bold">Secondary Action</p>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-lg h-12 px-5 bg-secondary-brown text-white text-base font-bold transition-all active:scale-95">
+<span class="truncate">Secondary Brown (#5D4037)</span>
+</button>
+</div>
+<div class="space-y-2">
+<p class="text-[10px] text-slate-400 uppercase font-bold">Ghost Variant</p>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-lg h-12 px-5 border border-primary text-primary text-base font-bold bg-transparent">
+<span class="truncate">Outlined State</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Inputs Section -->
+<section class="px-4 pt-8">
+<h3 class="serif-label text-xl font-bold mb-4 border-b border-border-dark pb-2">Form Inputs</h3>
+<div class="space-y-4">
+<label class="flex flex-col w-full">
+<p class="serif-label text-lg font-medium pb-2">Strategic Objective</p>
+<input class="form-input flex w-full rounded-lg text-white border border-border-dark bg-card-dark focus:border-primary focus:ring-1 focus:ring-primary h-14 placeholder:text-slate-500 p-[15px] text-base" placeholder="Enter long-term goal..." value="Q4 Operational Excellence"/>
+</label>
+<div class="flex flex-col w-full">
+<p class="serif-label text-lg font-medium pb-2">Strategic Goal Selector</p>
+<div class="relative cursor-pointer flex items-center justify-between w-full rounded-lg text-white border border-border-dark bg-card-dark h-14 px-4">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">target</span>
+                            Revenue Milestone 2024
+                        </span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Kanban Template Section -->
+<section class="px-4 pt-8">
+<h3 class="serif-label text-xl font-bold mb-4 border-b border-border-dark pb-2">Kanban Card Template</h3>
+<div class="bg-card-dark border border-border-dark rounded-xl p-4 shadow-xl">
+<div class="flex justify-between items-start mb-3">
+<span class="bg-primary/20 text-primary text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-tighter">High Priority</span>
+<span class="material-symbols-outlined text-slate-500 text-sm">more_horiz</span>
+</div>
+<h4 class="font-display font-semibold text-base mb-4">Execute Q4 farm-to-table supply chain audit</h4>
+<div class="flex justify-between items-center">
+<div class="flex -space-x-2">
+<img class="size-8 rounded-full border-2 border-card-dark object-cover" data-alt="Male executive headshot avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKG1vGQ3TTYm3ggVxyqYEtAcuOhY6VBc8fXs8cTVWZOyybuIq7Z6XscXXvoCBWgQCM3SOAj9sYAUMOAevq5QEzMnQULVDUr_rYymG0Q3q7dmf3A5Au4B2MzsIGyVxliDjomDMqBlOyPepiwuFWjXP611zucm48p9MrOn8Wwf1gmmK3dzHC6WBtjkbKz8K6dUmYDdsdURU0SmHMcslXaoPZEQCwzAUaG-pFt3n4rK6qz4guCALJB4LQ8-uoRWXObT6zLaPZzQig168"/>
+<img class="size-8 rounded-full border-2 border-card-dark object-cover" data-alt="Female professional headshot avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6uSz-o9ehMZmK98VVdEfWjoo6zPG1ECmow25fIk0mihJG5hK1JdODM_WGqKUHdJRKydmV7ey93mbFnuAB6ZyMoByBUQMlOlF5EJgSEfrFtwlfrCPEkK3O7UQNAOggtyT2p9T8jEBzVOnE21vlIad7WXlw8vLtSWaT1kNHWTNZofEqW3jKdxDyY4yfZNs4-naEah_hiviQFpk-XDbQDUyAn-vBGMSPzpGuxUO-U2zv5vhWE-sp2e_ZUybkmtLKn7i_WUVoq7L1_RY"/>
+</div>
+<div class="flex items-center text-slate-400 text-xs gap-1">
+<span class="material-symbols-outlined text-xs">calendar_today</span>
+                        Oct 24
+                    </div>
+</div>
+</div>
+</section>
+<!-- Family Mood Board Avatars -->
+<section class="px-4 pt-8">
+<h3 class="serif-label text-xl font-bold mb-4 border-b border-border-dark pb-2">Family Mood Board Avatars</h3>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative p-1 rounded-full border-2 border-primary">
+<img class="size-14 rounded-full object-cover" data-alt="Father portrait avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMK0xkogBr3m5UIv8epIgmLFPnkdXv5CVySCyg0AdKEHxG2uWU5g7FD-sJQpdM5V3efRbHzkd8LEmq7R4YzJ9yqhMaIJk_MZM3UI5aUR0NB2E8_lMtLSqqMOl6XXvGrOWgCJkZvbT2yRyzYF_K2n6JHjRFfsW43aYEWOHya_EfY6-k2kuvGIlQiUoa5gdrltAZlmfMcr8QExfJV7_fW-QOHc9C4usHDMqqfeamZHgtBM6jqOY0y40CLgCn3vq07sTnC460aQzIKe8"/>
+<span class="absolute bottom-0 right-0 size-4 bg-green-500 border-2 border-background-dark rounded-full"></span>
+</div>
+<span class="text-[10px] font-medium">David (CEO)</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0 opacity-60">
+<div class="relative p-1 rounded-full border-2 border-transparent">
+<img class="size-14 rounded-full object-cover" data-alt="Mother portrait avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa3NYbPVH1oYLEhMwgxFrgigyZIMJpJls8886bjJXlrlGihfC-AqqvYOP9gOOxeDpty4YDFZU_aZ9J2S8evLQpThUXeCD_z7UaXRS9bYvat9ZE9k8bJOwx6l3sMgcb4ychYLRfpgk9Pgh_3NNBxJX93ru1t4y506DziDrQ9kGLG6UJE35-hCMA8c9t1PyUjbqSBgs6GK5eiUOU4QAezTPSGcwaKVaWTFoXeJCZ97oayiFG_LQNjrf53VWbR3WiGEu1UZiNnsjeD44"/>
+</div>
+<span class="text-[10px] font-medium">Elena</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative p-1 rounded-full border-2 border-secondary-brown">
+<img class="size-14 rounded-full object-cover" data-alt="Son portrait avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx_DKAhNqdYg7toI7_bF7A0IHiBl1Fsx_6EHXHoMITOzGjLIVpwZ963d5g8_Us8NpRViaFTDnxQpCIhTZAA32kBTrZ5gCbRlKHA6ZG1VBN6s3wYpLik0xlgK5QR23ZX4M67t9-4doHTzjYBtbZ9dEvfXBWGX_0YLzZNcjGgJmFibwQbl5q40iOi63AJ4lqO-JjAOS-zqzla_-n293wjyWGUungzVwWQ2n15szdk3NvTxWv4quIAMdN2Ji8KBC3QY3smCw_uCSLQCQ"/>
+<span class="absolute bottom-0 right-0 size-4 bg-amber-500 border-2 border-background-dark rounded-full"></span>
+</div>
+<span class="text-[10px] font-medium">Marcus</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative p-1 rounded-full border-2 border-transparent">
+<img class="size-14 rounded-full object-cover" data-alt="Daughter portrait avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAT_zUO9GyDPiomkbOyapX4NL02hJ_-TMZCqMcxBelkzRP-E1BiAGncOHcyK2Cd5ZEIx92Mk5BonrCzGZXNm_00wUlnSun9ZnD3AhfxIqee8jV3hKV_1klvBdKvblySV56GwySXT2TdazDTc01vflbq4iieLXY8v3VRERtdyea7EZI46O8T5-4xgcvOiavkSqHQMQatAvolGjI2YxVB3Z4rNuXWgjZdeMGwnIAMTlZevY0o_lNxcuLC7Z2HIr1uENTYFxb_aBgON0"/>
+</div>
+<span class="text-[10px] font-medium">Sophie</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="size-14 rounded-full bg-border-dark border-2 border-dashed border-primary/40 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/60">add</span>
+</div>
+<span class="text-[10px] font-medium">Add New</span>
+</div>
+</div>
+</section>
+<!-- Toast Notification (Accountability Nudge) -->
+<section class="px-4 pt-8">
+<h3 class="serif-label text-xl font-bold mb-4 border-b border-border-dark pb-2">Accountability Nudge</h3>
+<div class="bg-secondary-brown text-white p-4 rounded-xl shadow-2xl flex items-center gap-4 border border-white/10">
+<div class="size-10 bg-white/20 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">notifications_active</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Action Required</p>
+<p class="text-xs text-white/80">Marcus hasn't updated his weekly goal yet. Send a nudge?</p>
+</div>
+<button class="text-xs font-bold uppercase tracking-wider text-primary">Nudge</button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Mock (iOS) -->
+<div class="fixed bottom-0 left-0 right-0 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-xl border-t border-border-dark/30 z-[100]">
+<div class="max-w-[480px] mx-auto flex justify-around items-center h-20 px-6 pb-4">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold">Design</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold">Goals</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-[10px] font-bold">Team</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold">Settings</span>
+</div>
+</div>
+</div>
+</body></html>

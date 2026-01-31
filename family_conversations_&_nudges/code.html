@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Family Conversations &amp; Nudges</title>
+<!-- Google Fonts: Playfair Display for headers, Manrope for body -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d4a5a5",
+                        "background-light": "#FAF8F5", // Cream requested
+                        "background-dark": "#1d1515",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "playfair": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nudge-active {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#171212] dark:text-[#FAF8F5]">
+<div class="relative flex min-h-screen w-full flex-col max-w-[480px] mx-auto overflow-x-hidden shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- Header Section -->
+<header class="flex flex-col gap-2 p-4 pb-2 sticky top-0 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md z-10">
+<div class="flex items-center h-12 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary" data-alt="User profile picture of a professional woman" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBqTeLJ6Hhbh_Klk_oVL1BU9LIGR-oybGzgNUHZiDXCwx7CgtyNso32WIEuqw4ZX_C9reAA1jBibhYvb2fFYESr5J0y3T66bt9lDiIzuFwGHqnfirW2oQM_X1_rbjf0Tx-gByM0NpiyalpBLILilyyx6-CaIoO_DSz1koAVib4c1Uhlzv1WyX85ekiyDdr5EH2lOjKDAvSTF0CRrRXjVRYHNa_p-gIO3DTEDH1ESNbQCqJkPXpq9RIGqwNb2iCjz4Z_T_GJw8FCkQ");'>
+</div>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-10 w-10 bg-primary/10 text-primary dark:text-primary transition-colors">
+<span class="material-symbols-outlined">edit_square</span>
+</button>
+</div>
+</div>
+<h1 class="font-playfair text-[#171212] dark:text-white tracking-tight text-3xl font-bold leading-tight">Messages</h1>
+</header>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-11 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-[#836363] flex border-none bg-white dark:bg-[#2d2424] items-center justify-center pl-4 rounded-l-xl">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-white dark:bg-[#2d2424] text-[#171212] dark:text-white focus:ring-0 h-full placeholder:text-[#836363] px-4 rounded-r-xl text-sm" placeholder="Search conversations..." value=""/>
+</div>
+</label>
+</div>
+<!-- Accountability Nudges (Story Carousel) -->
+<section class="py-2">
+<div class="flex items-center justify-between px-4 pb-2">
+<h3 class="text-[#171212] dark:text-white text-base font-bold leading-tight tracking-[-0.015em]">Accountability Nudges</h3>
+<span class="text-xs font-semibold text-primary uppercase tracking-wider">3 Pending</span>
+</div>
+<div class="flex w-full overflow-x-auto px-4 py-3 no-scrollbar">
+<div class="flex min-h-min flex-row items-start justify-start gap-5">
+<!-- Nudge 1 -->
+<div class="flex flex-1 flex-col justify-center gap-2 w-16 text-center shrink-0">
+<div class="relative group">
+<div class="w-16 h-16 bg-center bg-no-repeat aspect-square bg-cover rounded-full ring-2 ring-primary ring-offset-2 ring-offset-background-light dark:ring-offset-background-dark p-0.5" data-alt="Sarah, Executive Partner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZFtwxRprToKKQRPArvsQMfQXT5oq4p02nVHMcAhZK4CF-ewQXueQXsJcQf_2vEENcu1ZhdolwlDakAG443yneR-GfQvIog4y81Pva8NfUE7hAnZw3u8MW-og7Q-xCewny_M7isPcOhGuIOIgOwTOMD0h9UkX8JZaDAZuJGibIGX79W76tmjsULf9qqr2A2wngeCH3zQvtEePPH9Cq9TAbF3jvegkLKymwvbtzwinon4ners32a4WWwI-usYzEVw9q8kqaH1N3WqU");'>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-white text-[10px] rounded-full w-6 h-6 flex items-center justify-center border-2 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-xs nudge-active">notifications_active</span>
+</div>
+</div>
+<p class="text-[#171212] dark:text-[#FAF8F5] text-[12px] font-semibold leading-normal truncate">Sarah</p>
+</div>
+<!-- Nudge 2 -->
+<div class="flex flex-1 flex-col justify-center gap-2 w-16 text-center shrink-0">
+<div class="relative group">
+<div class="w-16 h-16 bg-center bg-no-repeat aspect-square bg-cover rounded-full ring-2 ring-primary ring-offset-2 ring-offset-background-light dark:ring-offset-background-dark p-0.5" data-alt="James, Exco Member" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAVzK9ZhlURp1i8aHMKlSwa1tB5lk340soOppp5YOWwBr9JGuijAZ7LtCY_gGn4LbMepffvTZfHrFv9Wn0c2y-jsiOhz5AgRAMu5RWqjgyR9BIzo7eGjmjEPk4bMeigcVOhbyiw574AGKjz6PAIJzBS84-YSvLPBxElSNbalu2x7Dd9jotUNX7amaa1DZYJ6GdUnHTUMtYgF0N9DgPviO3e6re9PBK8TPznAciDp8U9p0zvFYAnfhyWSVCzHfgd4bRoOijDG16RXDQ");'>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-white text-[10px] rounded-full w-6 h-6 flex items-center justify-center border-2 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-xs nudge-active">history</span>
+</div>
+</div>
+<p class="text-[#171212] dark:text-[#FAF8F5] text-[12px] font-semibold leading-normal truncate">James</p>
+</div>
+<!-- Nudge 3 -->
+<div class="flex flex-1 flex-col justify-center gap-2 w-16 text-center shrink-0 opacity-60">
+<div class="w-16 h-16 bg-center bg-no-repeat aspect-square bg-cover rounded-full border border-gray-200 dark:border-gray-700" data-alt="Michael, Partner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCoBgv8GPKPIgvhzyjXV9SoXAuHxZ7wFTPOgplzRLFm7KMBBBoSmOld96-9ubMKPx4AXKX0uMbcYV4eVS0o5w3I0fgqBTrA7EPNsCjIdtQ_wgytq6frFWbcLIIzOeE_w2da3n8ErN6ddpVHb6Se47QkIdsNY1BWsogWZ-feBTVp5QefhshPjJUMAGZNAbsl9sKAWsuM7cwv2FeT6jDYShty-2UZ60jApmfUM1ab-TOV3r5opb-KQmjcGO68tO17GCc7bH3Rjtj36OU");'>
+</div>
+<p class="text-[#171212] dark:text-[#FAF8F5] text-[12px] font-normal leading-normal truncate">Michael</p>
+</div>
+<!-- Nudge 4 -->
+<div class="flex flex-1 flex-col justify-center gap-2 w-16 text-center shrink-0 opacity-60">
+<div class="w-16 h-16 bg-center bg-no-repeat aspect-square bg-cover rounded-full border border-gray-200 dark:border-gray-700" data-alt="Elena, Operations Lead" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAaQZ2l2OrZJ4WhjW8cKF48v-_0lvZ0lo0T2UHXZ6gT3lt3Ox8K_P2yzXY-6VKvz2wsVLfO8lxkAB6sr_QMQrfW6bi4NoKrDsJ7SYAhPUms5jefpsaQe4HKETWXA811USuwF-g6Ht4N4RK1N5DB8xhoGa99Hh0XmzxVrmdyM3yiUmQ6ouKjX5HjyHxsxV7V0sfMuAbnqjWMWGTnJ3tzHwpcVdbv6F7zwdwHt53R-1h27PCpIWprTRX2Pfy65SGgZUm6V5tmY4JQTwU");'>
+</div>
+<p class="text-[#171212] dark:text-[#FAF8F5] text-[12px] font-normal leading-normal truncate">Elena</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Conversation List -->
+<section class="flex flex-col flex-1 bg-white/50 dark:bg-background-dark/50 rounded-t-[32px] mt-4 shadow-inner">
+<h3 class="text-[#171212] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-6 pb-2 pt-6">Family Conversations</h3>
+<div class="flex flex-col px-2">
+<!-- Chat Item 1: Priority/Nudge -->
+<div class="flex items-center gap-4 p-4 hover:bg-primary/5 rounded-2xl transition-colors cursor-pointer group">
+<div class="relative">
+<div class="size-14 bg-center bg-no-repeat bg-cover rounded-full" data-alt="Sarah, Exco Partner avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4b4JbwYA3Cph-OZHAyJvWv_vBFE0hSCUdngujgCJFI9p1UjsPEQ9wWnm7oWNTAkKbeQydBPprbP9RuXXuGHM42FURSQL1LDyDHn9LxJ-gu4h2Lr-nojFPut0oslDeDeurKqTTx6H0tq28c_opVmF97G4cPd9Bqg02p0nKXMyl0ZFZWSUhWNr8WZvN7_A8Rerc2wNw33FY8oNGEP2taR_zAjgfkeKZwGszIVdigIrzBPBZC_yhd3-pq6H42UCJLxi0xpq1vd8MEdo");'>
+</div>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-green-500 border-2 border-white dark:border-background-dark rounded-full"></div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<p class="text-sm font-bold text-[#171212] dark:text-white truncate">Sarah <span class="text-[10px] font-medium text-primary bg-primary/10 px-1.5 py-0.5 rounded ml-1">Exco Partner</span></p>
+<p class="text-[11px] text-[#836363] dark:text-gray-400">10:45 AM</p>
+</div>
+<p class="text-xs text-primary font-bold mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] nudge-active">priority_high</span>
+                            Nudge: Weekly Planner update needed
+                        </p>
+<p class="text-sm text-[#171212]/70 dark:text-gray-300 truncate mt-1">Hey team, let's look at the Monday goals before the call...</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="bg-primary h-2 w-2 rounded-full"></div>
+</div>
+</div>
+<!-- Chat Item 2 -->
+<div class="flex items-center gap-4 p-4 hover:bg-primary/5 rounded-2xl transition-colors cursor-pointer group">
+<div class="relative">
+<div class="size-14 bg-center bg-no-repeat bg-cover rounded-full" data-alt="James, Exco Member avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBc0F9aOmHwBnwBTnvpafjbR01JYFhjQs7rTaab91-ClNnHd3K76evA6EDuInkaJ2zvkgn7lQcUUQ8j-pDkNf08zS1l6q9wPQ1gbBkZmhcon7bFwua5xIQxG4EYyvwXb7FfFJVszLGowRZcycNP7UunG5OIpRijh7VpNYWrDeeuujteA1STFUq3bDa2VxAvsidMbTqYkySriMPs7qptrr0Ko3F2HTvn3g0ANwoJ17mBifRaby1DpO7SvDH-hcJtRObTT7fwQwpAiqc");'>
+</div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<p class="text-sm font-bold text-[#171212] dark:text-white truncate">James <span class="text-[10px] font-medium text-gray-500 bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded ml-1">Member</span></p>
+<p class="text-[11px] text-[#836363] dark:text-gray-400">09:12 AM</p>
+</div>
+<p class="text-sm text-[#171212]/70 dark:text-gray-300 truncate mt-1">The Growth Farm deck is ready for review. Thoughts?</p>
+</div>
+</div>
+<!-- Chat Item 3: Re: Planner -->
+<div class="flex items-center gap-4 p-4 hover:bg-primary/5 rounded-2xl transition-colors cursor-pointer group">
+<div class="relative">
+<div class="size-14 bg-center bg-no-repeat bg-cover rounded-full" data-alt="Michael, Partner avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2GgZlFm-G4FH9sE9Ej9Nxv1HvSLiAYqYUIdX5J3SW-LUvgkneNeLFjSL1mbSCu1leAlEAP-wIPLGw5Og_UtY3r8ej9KAgTaGcS_pxqqkp4jGq65Itl7xCqe4VcienkBXR1Omg6VAyhtAoEn0sTs9inHrajjwGwOV3SgSscF0Li8AO8Q5oxM33924p0vg_hpxxlkjeEsLZHVW5tIh79sMy5qFoobqeaQgz4APM3hOmWMTz_-m8QoeDIEejXWgwSix8LFQ0LJY0vIA");'>
+</div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<p class="text-sm font-bold text-[#171212] dark:text-white truncate">Michael <span class="text-[10px] font-medium text-primary bg-primary/10 px-1.5 py-0.5 rounded ml-1">Partner</span></p>
+<p class="text-[11px] text-[#836363] dark:text-gray-400">Yesterday</p>
+</div>
+<div class="flex items-center gap-1.5 mt-1 bg-background-light dark:bg-[#2d2424] px-2 py-1 rounded-lg w-fit">
+<span class="material-symbols-outlined text-[14px] text-primary">calendar_today</span>
+<p class="text-[10px] font-bold text-[#171212] dark:text-white uppercase tracking-tighter">Re: Monday Goals</p>
+</div>
+<p class="text-sm text-[#171212]/70 dark:text-gray-300 truncate mt-1">Confirmed the KPIs for next week. Let's grow.</p>
+</div>
+</div>
+<!-- Chat Item 4 -->
+<div class="flex items-center gap-4 p-4 hover:bg-primary/5 rounded-2xl transition-colors cursor-pointer group">
+<div class="relative">
+<div class="size-14 bg-center bg-no-repeat bg-cover rounded-full" data-alt="Elena, Operations Lead avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBvYVWvNb2vNbRk18eZCTxqlXSELlmprdMWAhUAmiO2crmDDosgJg5ryKuJuXKIcoUa480iCDh2C2WSMnrQ3c41lAJuexrGVEVYAYUJTOqTyF9UfCU2k_IDzMRjQE4TpObA1NV3zLwkNc_Pxaraf5eEQG1hOQbshFspysnIGyElxm5mWaxKRiDgZtA1zUsLMvXrg00duwLqWrqI43Tr8H1SmBPcXqaHxzTVhKFtEMofFRcIX5cqFGGEHmxmpwTgvgqC9SdQ4uMgWwA");'>
+</div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<p class="text-sm font-bold text-[#171212] dark:text-white truncate">Elena <span class="text-[10px] font-medium text-gray-500 bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded ml-1">Ops Lead</span></p>
+<p class="text-[11px] text-[#836363] dark:text-gray-400">Yesterday</p>
+</div>
+<p class="text-sm text-[#171212]/70 dark:text-gray-300 truncate mt-1">Logistics for the family retreat are finalized!</p>
+</div>
+</div>
+</div>
+<!-- Bottom Padding for Floating Button -->
+<div class="h-24"></div>
+</section>
+<!-- iOS Style Navigation / FAB -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 flex items-center bg-[#171212]/90 dark:bg-white/90 backdrop-blur text-white dark:text-[#171212] px-6 py-3 rounded-full shadow-2xl gap-8 z-20">
+<button class="flex flex-col items-center gap-0.5">
+<span class="material-symbols-outlined text-2xl">chat</span>
+<span class="text-[9px] font-bold uppercase">Inbox</span>
+</button>
+<button class="flex flex-col items-center gap-0.5 text-gray-500">
+<span class="material-symbols-outlined text-2xl">event_note</span>
+<span class="text-[9px] font-bold uppercase">Planner</span>
+</button>
+<div class="w-[1px] h-6 bg-gray-600/50"></div>
+<button class="flex flex-col items-center gap-0.5 text-gray-500">
+<span class="material-symbols-outlined text-2xl">groups</span>
+<span class="text-[9px] font-bold uppercase">Family</span>
+</button>
+</div>
+</div>
+</body></html>

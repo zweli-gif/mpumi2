@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Growth Farm - Executive Family Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-brown": "#4d3a34",
+                        "brand-pink": "#d48891",
+                        "brand-cream": "#f5f2ed",
+                        "text-main": "#3c332f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-brand-cream text-text-main font-display antialiased;
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .mood-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(4px);
+        }
+        .circular-progress {
+            background: conic-gradient(var(--tw-color-brand-pink) calc(var(--progress) * 1%), #e5e7eb 0);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-brand-cream">
+<div class="relative flex h-screen flex-col overflow-hidden max-w-md mx-auto bg-brand-cream">
+<header class="pt-12 px-6 pb-4 bg-white/50 border-b border-primary-brown/5">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-2">
+<div class="relative w-8 h-8 flex items-center justify-center">
+<span class="material-symbols-outlined text-brand-pink text-3xl">child_care</span>
+<div class="absolute -top-1 -right-1 w-3 h-4 bg-brand-pink rounded-full opacity-80"></div>
+</div>
+<div class="flex flex-col leading-none">
+<span class="font-bold text-primary-brown text-lg tracking-tight">Growth</span>
+<span class="font-bold text-primary-brown text-lg tracking-tight -mt-1">Farm</span>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary-brown/60">notifications</span>
+<div class="w-8 h-8 rounded-full bg-brand-pink/20 flex items-center justify-center text-brand-pink font-bold text-xs border border-brand-pink/30">JD</div>
+</div>
+</div>
+<nav class="flex justify-between items-center px-2">
+<a class="text-xs font-bold uppercase tracking-wider text-primary-brown border-b-2 border-brand-pink pb-1" href="#">BD</a>
+<a class="text-xs font-bold uppercase tracking-wider text-primary-brown/40 pb-1" href="#">Ventures</a>
+<a class="text-xs font-bold uppercase tracking-wider text-primary-brown/40 pb-1" href="#">Studio</a>
+<a class="text-xs font-bold uppercase tracking-wider text-primary-brown/40 pb-1" href="#">Admin</a>
+</nav>
+</header>
+<main class="flex-1 overflow-y-auto pb-32">
+<section class="px-6 py-6 grid grid-cols-2 gap-4">
+<div class="bg-white rounded-2xl p-4 flex flex-col items-center justify-center shadow-sm border border-primary-brown/5">
+<div class="relative flex items-center justify-center w-24 h-24 rounded-full border-8 border-brand-cream">
+<svg class="absolute transform -rotate-90 w-24 h-24">
+<circle class="text-brand-cream" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-brand-pink" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="251.2 * (1 - 0.85)" stroke-width="8"></circle>
+</svg>
+<span class="text-2xl font-black text-primary-brown">85%</span>
+</div>
+<span class="text-[10px] font-bold uppercase text-primary-brown/50 mt-2">Health Score</span>
+</div>
+<div class="bg-white rounded-2xl p-4 flex flex-col justify-between shadow-sm border border-primary-brown/5">
+<div>
+<p class="text-[10px] font-bold uppercase text-primary-brown/50">YTD Revenue</p>
+<p class="text-xl font-black text-primary-brown">$984k</p>
+</div>
+<div class="mt-2">
+<div class="flex justify-between items-end text-[10px] mb-1">
+<span class="text-brand-pink font-bold">82% of target</span>
+<span class="text-primary-brown/40">Goal: $1.2M</span>
+</div>
+<div class="h-2 w-full bg-brand-cream rounded-full overflow-hidden">
+<div class="h-full bg-brand-pink w-[82%]"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 mb-6">
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-bold text-primary-brown">Family Mood Board</h3>
+<span class="text-[11px] font-medium text-brand-pink">View All</span>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-2 -mx-1 px-1 scrollbar-hide">
+<div class="flex-shrink-0 w-24 h-32 rounded-2xl bg-white p-3 flex flex-col items-center justify-between border border-primary-brown/5 shadow-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-brand-cream">
+<img alt="Team Member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBacgySWFDZAjLoZO06VW1S52QEIdnxX8RJKEcSAteq-Hd96p1EIjLK09zPErVoXnWuLIXfLJEmpLrGsbRRGe6BR7Cyq7_tiU6PUaFR3WjHGRQOsCvvmwSbCafI2rLBbmLPZvuTSNlKwkdhdzY8Cb8_5tVjWW2zH32lLB4Z0b0YfBaFuM6CBK1WHoj0Kg3G8chdtPjlZrOr59MJvhP3bXV97Oj60woq0VHXxar8U_HOxPZKRRbDsvEVL0mKxNG5XpSEY8QDD90LYEU"/>
+</div>
+<span class="text-[24px]">🔥</span>
+<p class="text-[10px] font-bold text-primary-brown/80">Felix</p>
+</div>
+<div class="flex-shrink-0 w-24 h-32 rounded-2xl bg-white p-3 flex flex-col items-center justify-between border border-primary-brown/5 shadow-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-brand-cream">
+<img alt="Team Member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBopzPuWnemFbTxNZhYotEtfP27vrDoEf81apRAp9EYEiztztP-Wf1ygW791AO5p-K08ub4njroEeDJ4P0r7XAKy4gXcc7SvxEaf875G1CETQQNtrnUS8Iaqr0u2RXi8YrJdvsvYn2_OxN-M81TzusZZM1rGStlxtFGUtolMec-igNeJiTzxB3p6h8APkKtDbwZeR_fA2xsEZqU2c_QsurMCp8mmzWTTzRRINEQy2X9GHP_xyQurbB8HT2avPxO8Gblzx2xFL67cKk"/>
+</div>
+<span class="text-[24px]">✨</span>
+<p class="text-[10px] font-bold text-primary-brown/80">Sarah</p>
+</div>
+<div class="flex-shrink-0 w-24 h-32 rounded-2xl bg-white p-3 flex flex-col items-center justify-between border border-primary-brown/5 shadow-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-brand-cream">
+<img alt="Team Member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcOUn5Id-8pDe634BGYyeCrpJ4k1r7G8qnsD3CU6AQcjPuww_Qp62h1BOHESuZvrVw9DkVzwyDadn8-dM9l-wrDvkgK8A4_c6OAKwMaAY5STY9KQb2v8zsNGx6bEVfbB0Uqy0HyfA4EDgGbycV-jXf0OlMjNafAUfkHb8l16TuIF-FSNtnYr63MpipYGZqDagPhV4ke6_4shfNYycJRqdCuthe4FaplO09kyTsXjUwI4HHXdlPfnwVlWtEh78G4axRDC92bzhJClU"/>
+</div>
+<span class="text-[24px]">🧘‍♂️</span>
+<p class="text-[10px] font-bold text-primary-brown/80">Marco</p>
+</div>
+<div class="flex-shrink-0 w-24 h-32 rounded-2xl border-2 border-dashed border-primary-brown/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-brown/20 text-3xl">add</span>
+</div>
+</div>
+</section>
+<section class="px-6 mb-8">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-red-400 text-sm">warning</span>
+<h3 class="font-bold text-primary-brown">Critical Admin</h3>
+</div>
+<div class="space-y-3">
+<div class="bg-white rounded-xl p-4 flex items-center justify-between border-l-4 border-red-400 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-red-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-red-400">account_balance</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary-brown leading-tight">Tax Liability</p>
+<p class="text-[11px] text-red-400 font-medium">Outstanding • Due 28 Feb</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary-brown/20">chevron_right</span>
+</div>
+<div class="bg-white rounded-xl p-4 flex items-center justify-between border-l-4 border-amber-400 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-amber-500">receipt_long</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary-brown leading-tight">VAT Liability</p>
+<p class="text-[11px] text-amber-500 font-medium">Due Soon • 25 Jan</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary-brown/20">chevron_right</span>
+</div>
+<div class="bg-white rounded-xl p-4 flex items-center justify-between border-l-4 border-amber-400 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-amber-500">description</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary-brown leading-tight">Client MSAs</p>
+<p class="text-[11px] text-amber-500 font-medium">2 Expiring • Review Needed</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary-brown/20">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-primary-brown/10 px-6 pb-8 pt-4 max-w-md mx-auto z-50">
+<div class="flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-brand-pink">grid_view</span>
+<span class="text-[10px] font-bold text-brand-pink">Dashboard</span>
+</a>
+<div class="relative">
+<button class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-primary-brown/40">settings_input_component</span>
+<span class="text-[10px] font-bold text-primary-brown/40">Operations</span>
+</button>
+<div class="absolute -top-1 -right-1 w-2 h-2 bg-brand-pink rounded-full"></div>
+</div>
+<a class="flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined text-primary-brown/40">calendar_view_week</span>
+<span class="text-[10px] font-bold text-primary-brown/40">Weekly</span>
+</a>
+<a class="flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined text-primary-brown/40">calendar_view_month</span>
+<span class="text-[10px] font-bold text-primary-brown/40">Monthly</span>
+</a>
+<a class="flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined text-primary-brown/40">settings</span>
+<span class="text-[10px] font-bold text-primary-brown/40">Setup</span>
+</a>
+<a class="flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined text-primary-brown/40">group</span>
+<span class="text-[10px] font-bold text-primary-brown/40">Team</span>
+</a>
+</div>
+</nav>
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary-brown rounded-full flex items-center justify-center text-white shadow-lg z-40 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">add_reaction</span>
+</button>
+</div>
+
+</body></html>

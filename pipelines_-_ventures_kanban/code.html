@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pipelines - Ventures Kanban</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter and Playfair Display -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5d4037",
+                        "accent-pink": "#D4A5A5",
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#1c1816",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#161312] dark:text-stone-100 min-h-screen">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-20 bg-background-light dark:bg-background-dark border-b border-stone-200 dark:border-stone-800">
+<div class="flex items-center p-4 justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary cursor-pointer">arrow_back</span>
+<h2 class="font-serif text-2xl font-bold leading-tight tracking-tight text-primary dark:text-accent-pink">Ventures</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center">
+<span class="material-symbols-outlined text-primary dark:text-stone-300">search</span>
+</button>
+<button class="flex items-center justify-center">
+<span class="material-symbols-outlined text-primary dark:text-stone-300">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Horizontal Tabs/Stages Selection -->
+<div class="overflow-x-auto no-scrollbar">
+<div class="flex border-b border-stone-200 dark:border-stone-800 px-4 min-w-max">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-primary pb-3 pt-2" href="#">
+<p class="text-xs font-bold uppercase tracking-wider">Idea Dump</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-stone-500 pb-3 pt-2 px-6" href="#">
+<p class="text-xs font-bold uppercase tracking-wider">Concept</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-stone-500 pb-3 pt-2 px-6" href="#">
+<p class="text-xs font-bold uppercase tracking-wider">Discovery</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-stone-500 pb-3 pt-2 px-6" href="#">
+<p class="text-xs font-bold uppercase tracking-wider">MVP Build</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-stone-500 pb-3 pt-2 px-6" href="#">
+<p class="text-xs font-bold uppercase tracking-wider">Pilot</p>
+</a>
+</div>
+</div>
+</div>
+<!-- Main Content Area: Horizontal Scrollable Board -->
+<main class="flex overflow-x-auto no-scrollbar h-[calc(100vh-120px)] snap-x snap-mandatory">
+<!-- Column 1: Idea Dump -->
+<section class="min-w-[85vw] md:min-w-[400px] snap-center p-4 border-r border-stone-200 dark:border-stone-800">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-serif text-xl font-bold text-primary dark:text-stone-200">Idea Dump (12)</h3>
+<span class="material-symbols-outlined text-stone-400">more_horiz</span>
+</div>
+<!-- Card 1 -->
+<div class="mb-4 bg-white dark:bg-stone-900 rounded-xl shadow-sm border border-stone-100 dark:border-stone-800 overflow-hidden">
+<div class="h-32 w-full bg-cover bg-center" data-alt="Office collaboration meeting background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuARoEbasrnO7WTRn2vbiIBV-cKFJ6gl6bMMXBBmbvCYPAeBMIQa-S64V0dEPKG9_Lymwyuf4LhlMssxuTIMcaNbsEOSmbwXjbMBSVAKGIAmjTYIv3eYRH8LxN8OLhbxyYAQjLwLIRzagV8ysOs1a1SVpWKeIi78amiI-B1D_54FBSGtjBcw84YEj7wnRJpnAZlQ3d1xlzjLaAmdwD9M0-V5cVqFxv8R1lIHEiSMZyFFvz9ju2OykdKCiswy-f_UoC42FR6RG-N1w18');"></div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<span class="text-[10px] uppercase font-bold tracking-widest text-accent-pink bg-accent-pink/10 px-2 py-1 rounded">High Priority</span>
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center text-[10px] text-white border border-white">BK</div>
+</div>
+</div>
+<p class="text-lg font-bold font-serif text-primary dark:text-stone-100">Briansfomo</p>
+<p class="text-stone-500 dark:text-stone-400 text-sm leading-relaxed">Social proof widget for high-traffic e-commerce storefronts.</p>
+<div class="flex items-center justify-between mt-2 pt-3 border-t border-stone-50/50">
+<div class="flex items-center gap-1 text-stone-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs">14 days in stage</span>
+</div>
+<button class="text-xs font-bold text-primary dark:text-accent-pink flex items-center gap-1">
+                            DETAILS <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="mb-4 bg-white dark:bg-stone-900 rounded-xl shadow-sm border border-stone-100 dark:border-stone-800 p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<span class="text-[10px] uppercase font-bold tracking-widest text-stone-400 bg-stone-100 dark:bg-stone-800 px-2 py-1 rounded">Normal</span>
+<div class="w-6 h-6 rounded-full bg-accent-pink flex items-center justify-center text-[10px] text-white">JD</div>
+</div>
+<p class="text-lg font-bold font-serif text-primary dark:text-stone-100">GreenLink</p>
+<p class="text-stone-500 dark:text-stone-400 text-sm leading-relaxed">Carbon credit marketplace for local regenerative farmers.</p>
+<div class="flex items-center justify-between mt-2 pt-3 border-t border-stone-50/50">
+<div class="flex items-center gap-1 text-stone-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs">2 days in stage</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Column 2: Concept -->
+<section class="min-w-[85vw] md:min-w-[400px] snap-center p-4 border-r border-stone-200 dark:border-stone-800">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-serif text-xl font-bold text-primary dark:text-stone-200">Concept (4)</h3>
+<span class="material-symbols-outlined text-stone-400">more_horiz</span>
+</div>
+<!-- Card 3 -->
+<div class="mb-4 bg-white dark:bg-stone-900 rounded-xl shadow-sm border border-stone-100 dark:border-stone-800 overflow-hidden">
+<div class="h-32 w-full bg-cover bg-center" data-alt="Agricultural supplier invoicing concept image" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDUvXIRNwL4P1y87fr-mawd2FTd51WFjqh04ZLOF8yp5j9WiPWpiI4y9J1gfcRwuXYokhWIKqjAnLLgjEQB9Ppc6zFZQxoSKXVYOUHKSbTizsa-2kk767IROTrXN7EN3vx7pHPwWzXkMyP9KAAcXinsredj8-iFuowR4sEQ5c73QAcqhSITQj8c83NbfSfDfSkpDnPNGmc0Qtrt1ZYWFan5KCepmTip6fpuSf_HAiW3YCBNNPTW791RpAjWXNQhRweEmElT3cdXYzc');"></div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<span class="text-[10px] uppercase font-bold tracking-widest text-orange-400 bg-orange-50 px-2 py-1 rounded">Due Soon</span>
+<div class="w-6 h-6 rounded-full bg-stone-700 flex items-center justify-center text-[10px] text-white">ML</div>
+</div>
+<p class="text-lg font-bold font-serif text-primary dark:text-stone-100">FarmPay</p>
+<p class="text-stone-500 dark:text-stone-400 text-sm leading-relaxed">Automated invoicing for regional agricultural suppliers.</p>
+<div class="flex items-center justify-between mt-2 pt-3 border-t border-stone-50/50">
+<div class="flex items-center gap-1 text-stone-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs">3 days in stage</span>
+</div>
+<button class="text-xs font-bold text-primary dark:text-accent-pink flex items-center gap-1">
+                            DETAILS <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Column 3: Discovery (Partial View) -->
+<section class="min-w-[85vw] md:min-w-[400px] snap-center p-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-serif text-xl font-bold text-primary dark:text-stone-200">Discovery (8)</h3>
+<span class="material-symbols-outlined text-stone-400">more_horiz</span>
+</div>
+<div class="mb-4 bg-white/50 dark:bg-stone-900/50 border-2 border-dashed border-stone-300 dark:border-stone-700 rounded-xl p-8 flex flex-col items-center justify-center text-center gap-2">
+<span class="material-symbols-outlined text-stone-300 dark:text-stone-600 text-4xl">folder_open</span>
+<p class="text-sm text-stone-400">Drag ventures here to move to discovery phase</p>
+</div>
+</section>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6">
+<button class="w-14 h-14 bg-primary text-white rounded-full shadow-xl flex items-center justify-center transition-transform hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-3xl font-bold">add</span>
+</button>
+</div>
+<!-- Bottom Navigation (iOS Style) -->
+<nav class="fixed bottom-0 w-full bg-white dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 px-6 py-3 flex justify-between items-center z-30">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold">Overview</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">account_tree</span>
+<span class="text-[10px] font-bold">Pipelines</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-stone-400">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold">Growth</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-stone-400">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[10px] font-bold">Finance</span>
+</div>
+</nav>
+<!-- Spacer for Bottom Nav -->
+<div class="h-20"></div>
+</body></html>
